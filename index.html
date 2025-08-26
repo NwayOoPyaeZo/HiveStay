@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HiveStay — Boutique Stays Inspired by the Hive</title>
+  <meta name="description" content="HiveStay offers warm, sophisticated stays with nature-inspired design. Enjoy curated amenities, serene rooms, and seasonal offers in Bangkok." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/logo-hivestay.png" />
+  <meta property="og:title" content="HiveStay — Boutique Stays Inspired by the Hive" />
+  <meta property="og:description" content="Elegant, nature-inspired rooms with curated amenities and seasonal offers." />
+  <meta property="og:image" content="assets/hero.jpg" />
+  <meta property="og:type" content="website" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top promo ribbon -->
+  <div class="promo" role="note" aria-label="Holiday offer">
+    <span>Holiday Rate: <strong>10% OFF</strong> • 3–10 November</span>
+    <a href="#offers" class="promo-link">View offer</a>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="HiveStay home">
+        <img src="HiveStay logo.svg" alt="HiveStay logo" width="280" height="80" />
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="#stay">Stay</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a class="btn btn-primary" href="#contact">Book now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <!-- Hero with Background Video -->
+<section id="home" class="hero">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="hotel bee.mp4" type="video/mp4" />
+    <source src="assets/hivestay-hero.webm" type="video/webm" />
+  </video>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <h1>Welcome to HiveStay</h1>
+      <p>Warm, sophisticated stays inspired by the hive — calm textures, gentle light, and thoughtful details.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#contact">Check availability</a>
+        <a class="btn btn-ghost" href="#offers">See seasonal offers</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Stay (Rooms) -->
+    <section id="stay" class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2>Your stay</h2>
+          <p>Three distinct room types crafted for quiet comfort and subtle bee‑inspired character.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card">
+            <img src="queenroom.jpg" alt="Queen Hive room with warm amber tones" />
+            <div class="card-body">
+              <h3>Queen Hive</h3>
+              <p>Cocooned elegance with a plush queen bed and soft, amber lighting.</p>
+              <div class="meta">
+                <span class="price">From THB 2,400/night</span>
+                <a class="link" href="#contact">Reserve</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="garden.jpg" alt="Garden Hive room overlooking greenery" />
+            <div class="card-body">
+              <h3>Garden Hive</h3>
+              <p>Serene garden views, natural textures, and a gentle morning hush.</p>
+              <div class="meta">
+                <span class="price">From THB 2,900/night</span>
+                <a class="link" href="#contact">Reserve</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="family room.jpg" alt="Family Hive room with flexible layout" />
+            <div class="card-body">
+              <h3>Family Hive</h3>
+              <p>Spacious comfort with flexible sleeping arrangements for together time.</p>
+              <div class="meta">
+                <span class="price">From THB 3,600/night</span>
+                <a class="link" href="#contact">Reserve</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Amenities -->
+    <section id="amenities" class="section soft">
+      <div class="container">
+        <header class="section-head">
+          <h2>Amenities</h2>
+          <p>Curated essentials for an unhurried stay.</p>
+        </header>
+        <ul class="amenities">
+          <li>
+            <span class="amenity-icon">🍯</span>
+            <div>
+              <h3>Breakfast & local honey</h3>
+              <p>Seasonal plates, artisan breads, and small-batch Thai honey.</p>
+            </div>
+          </li>
+          <li>
+            <span class="amenity-icon">🛜</span>
+            <div>
+              <h3>Fast Wi‑Fi</h3>
+              <p>Consistent, hotel‑grade connectivity across the property.</p>
+            </div>
+          </li>
+          <li>
+            <span class="amenity-icon">🏊</span>
+            <div>
+              <h3>Pool & lounge</h3>
+              <p>Quiet laps by day, a mellow glow by night.</p>
+            </div>
+          </li>
+          <li>
+            <span class="amenity-icon">🌿</span>
+            <div>
+              <h3>Nature‑tuned interiors</h3>
+              <p>Warm woods, honeyed tones, and restful textures.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Sound of HiveStay -->
+<section id="sound" class="section soft">
+  <div class="container">
+    <header class="section-head">
+      <h2>Sound of HiveStay</h2>
+      <p>Relax to the calm ambience inspired by nature and the hive.</p>
+    </header>
+    
+    <div class="audio-wrap">
+      <audio controls>
+        <source src="Modern_Corporate_Business_Background_Music.mp3" type="audio/mpeg" />
+        <source src="assets/hivestay-ambient.ogg" type="audio/ogg" />
+        Your browser does not support the audio element.
+      </audio>
+      <p class="fine">Tip: Best enjoyed with a cup of tea 🐝</p>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Offers (use your ad image here) -->
+    <section id="offers" class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2>Offers</h2>
+          <p>Time‑bound treats to sweeten your stay.</p>
+        </header>
+
+        <div class="offer">
+          <figure class="offer-media">
+            <!-- Replace with your holiday-rate ad -->
+            <img src="Black Modern and Bold Hotel Promotion Banner.jpg" alt="Holiday Rate: 10% off, 3–10 November" />
+          </figure>
+          <div class="offer-body">
+            <h3>Holiday Rate — 10% OFF</h3>
+            <p>Valid 3–10 November. Limited rooms. Book direct for best value.</p>
+            <ul class="bullets">
+              <li>Direct bookings only</li>
+              <li>Blackout dates may apply</li>
+              <li>Non‑stackable with other promotions</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-primary" href="#contact">Book the offer</a>
+              <a class="btn btn-ghost" href="https://www.comevisittourhive.com" target="_blank" rel="noopener">Visit our site</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section soft">
+      <div class="container">
+        <header class="section-head">
+          <h2>Gallery</h2>
+          <p>A glimpse of the hive.</p>
+        </header>
+        <div class="masonry">
+          <img src="wall_detail.jpg" alt="Honeycomb wall detail" />
+          <img src="bees in pool.jpg" alt="Poolside with gentle ripples" />
+          <img src="bee lobby.jpg" alt="Lobby vignette with warm wood" />
+          <img src="reading room.jpg" alt="Guestroom reading nook" />
+          <img src="canteen.jpg" alt="Breakfast with local honey" />
+          <img src="evening facade.jpg" alt="Evening facade glow" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+   <section id="location" class="section">
+  <div class="container">
+    <header class="section-head">
+      <h2>Location</h2>
+      <p>Interlaken, Switzerland</p>
+    </header>
+    <div class="location-grid">
+      <div>
+        <p>Nestled between lakes and mountains, HiveStay offers easy access to scenic trails, charming villages, and local shops. Let us guide you to hidden gems and memorable experiences tailored to your stay.</p>
+        <ul class="bullets">
+          <li>Nearby: Lake Thun, Lake Brienz, Harder Kulm</li>
+          <li>Transit: Interlaken Ost railway station within walking distance</li>
+        </ul>
+      </div>
+      <div class="map-wrap" aria-hidden="true">
+        <!-- Updated map embed -->
+        <iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Interlaken%20Switzerland&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Contact / Book -->
+    <section id="contact" class="section soft">
+      <div class="container">
+        <header class="section-head">
+          <h2>Book your stay</h2>
+          <p>We’ll confirm availability within 12 hours.</p>
+        </header>
+
+        <div class="contact-grid">
+          <form class="form" action="#" method="post" onsubmit="return false" aria-label="Booking form">
+            <div class="grid">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" required autocomplete="name" />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" required autocomplete="email" />
+              </label>
+              <label>
+                <span>Check-in</span>
+                <input type="date" name="checkin" required />
+              </label>
+              <label>
+                <span>Check-out</span>
+                <input type="date" name="checkout" required />
+              </label>
+              <label>
+                <span>Guests</span>
+                <input type="number" name="guests" min="1" max="6" value="2" />
+              </label>
+              <label>
+                <span>Room type</span>
+                <select name="room">
+                  <option>Queen Hive</option>
+                  <option>Garden Hive</option>
+                  <option>Family Hive</option>
+                </select>
+              </label>
+            </div>
+            <label class="full">
+              <span>Message (optional)</span>
+              <textarea name="message" rows="4" placeholder="Any preferences or arrival notes?"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Request booking</button>
+            <p class="fine">By submitting, you consent to be contacted about your request.</p>
+          </form>
+
+          <aside class="contact-aside">
+            <div class="contact-card">
+              <h3>Direct</h3>
+              <p><strong>Call/WhatsApp:</strong> +66 80 520 6594</p>
+              <p><strong>Email:</strong> stay@hivestay.gmail.com</p>
+              <p><strong>Website:</strong> <a href="https://www.comevisittourhive.com" target="_blank" rel="noopener">comevisittourhive.com</a></p>
+              <hr />
+              <p class="fine">Design credit: Naya J.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+<!-- Story / About HiveStay -->
+<section id="story" class="section soft">
+  <div class="container">
+    <header class="section-head">
+      <h2 style="color: var(--brown-900);">Our Story</h2>
+      <p style="color:#6b5f54;">A closer look at HiveStay’s philosophy, design, and feel.</p>
+    </header>
+    <div class="text-block" style="color: var(--ink); line-height:1.7;">
+      <p><strong style="color: var(--amber-600);">Our Business:</strong> HiveStay is a boutique hospitality experience nestled in the heart of Switzerland, where serene alpine landscapes meet thoughtful design. Each room and curated amenity is crafted to help guests unwind, reconnect with nature, and enjoy the calm rhythm of the mountains.</p>
+      
+      <p><strong style="color: var(--amber-600);">Color Palette:</strong> Inspired by the honeybee and natural materials, our palette balances warm ambers, soft sands, and deep browns. These colors harmonize with wood accents, soft lighting, and cozy textures, creating a soothing atmosphere that complements Switzerland’s crisp, clean air and scenic vistas.</p>
+      
+      <p><strong style="color: var(--amber-600);">Emotion & Branding:</strong> Beyond comfort, HiveStay evokes mood and memory. Every detail—from the tactile materials to the light streaming through chalet windows—reflects warmth, harmony, and understated elegance. Our branding conveys trust, calm, and quiet delight, making guests feel nurtured, inspired, and truly at home amidst the Alpine charm.</p>
+    </div>
+    <img src="icon.png" alt="HiveStay logo" width="280" height="280" />
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="foot-brand">
+        <img src="HiveStay logo.svg" alt="HiveStay" width="2400" height="68" />
+        <p>© <span id="year"></span> HiveStay. All rights reserved.</p>
+      </div>
+      <ul class="foot-nav">
+        <li><a href="#stay">Stay</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#contact">Book</a></li>
+      </ul>
+      <ul class="foot-social">
+        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Facebook">Facebook</a></li>
+      </ul>
+    </div>
+
+    <!-- JSON-LD: basic hotel info -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "name": "HiveStay",
+      "url": "https://www.comevisittourhive.com",
+      "logo": "https://www.comevisittourhive.com/assets/logo-hivestay.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chatuchak",
+        "addressRegion": "Bangkok",
+        "addressCountry": "TH"
+      },
+      "telephone": "+66 00 000 0000",
+      "amenityFeature": [
+        {"@type": "LocationFeatureSpecification","name":"Breakfast","value": true},
+        {"@type": "LocationFeatureSpecification","name":"Pool","value": true},
+        {"@type": "LocationFeatureSpecification","name":"Wi‑Fi","value": true}
+      ]
+    }
+    </script>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

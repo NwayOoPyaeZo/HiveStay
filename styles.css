@@ -1,0 +1,340 @@
+:root{
+  --amber-50:#FFF8E7;
+  --amber-100:#FCEFD1;
+  --amber-200:#F7DF9D;
+  --amber-400:#E6B93C;
+  --amber-600:#C49022;
+  --brown-900:#3E2B1F;
+  --ink:#1F1B16;
+  --sand:#F7F3EE;
+  --stone:#D9CFC2;
+  --white:#FFFFFF;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size:18px;
+  font-weight:400;
+  letter-spacing:0.2px;
+  color:var(--ink);
+  background:var(--sand);
+  line-height:1.6;
+}
+h1,h2,h3{
+  font-family: 'Times New Roman', Times, serif;
+  color:var(--brown-900);
+  line-height:1.2;
+  letter-spacing:0.5px;
+  margin:0 0 .5rem;
+}
+h1{
+  font-size:48px;
+  font-weight:700;
+}
+h2{
+  font-size:32px;
+  font-weight:600;
+}
+h3{
+  font-size:24px;
+  font-weight:400;
+}
+p{margin:.5rem 0 1rem}
+.fine{
+  font-size:14px;
+  font-weight:300;
+  line-height:1.4;
+}
+img{max-width:100%;display:block;border-radius:12px}
+.container{width:min(1100px,92%);margin-inline:auto}
+.section{padding:4rem 0}
+.section.soft{background:var(--amber-50)}
+.section-head{margin-bottom:1.5rem}
+.section-head p{color:#6b5f54}
+
+.skip-link{position:absolute;left:-9999px;top:auto}
+.skip-link:focus{left:1rem;top:1rem;background:#000;color:#fff;padding:.5rem 1rem;border-radius:8px;z-index:1000}
+
+/* Promo */
+.promo{
+  background:linear-gradient(90deg,var(--amber-200),var(--amber-100));
+  color:#503a23;
+  text-align:center;
+  padding:.5rem 1rem;
+  font-weight:600;
+  display:flex;gap:.75rem;align-items:center;justify-content:center;flex-wrap:wrap
+}
+.promo .promo-link{color:var(--brown-900);text-decoration:underline}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  backdrop-filter:saturate(180%) blur(8px);
+  background:rgba(247,243,238,.7);
+  border-bottom:1px solid rgba(0,0,0,.06)
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:.75rem 0}
+.brand img{display:block}
+
+.nav ul{display:flex;gap:1rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav a{color:#4a3b2f;text-decoration:none;font-weight:500}
+.nav a:hover{color:var(--brown-900)}
+
+.nav-toggle{
+  display:none;flex-direction:column;gap:5px;border:0;background:transparent;cursor:pointer
+}
+.nav-toggle span{width:26px;height:2px;background:#4a3b2f;display:block;border-radius:2px}
+
+/* Hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+/* lower video brightness a bit for better contrast */
+.hero-video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; /* behind text */
+  filter: brightness(0.55); /* darken so text is more readable */
+}
+
+/* Add a left-to-right dark overlay to improve legibility on bright parts */
+.hero::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg,
+    rgb(63, 9, 9) 0%,
+    rgba(0,0,0,0.40) 40%,
+    rgba(0,0,0,0.12) 100%);
+}
+
+/* Ensure hero copy sits above the overlay and is readable */
+.hero-copy{
+  position: relative;
+  z-index: 1;
+  color: var(--white);
+  max-width: 72ch; /* limit line length for readability */
+  padding-left: 2rem;
+  text-shadow: 0 8px 28px rgba(0,0,0,0.72);
+}
+
+/* Make sure headings/paragraphs inside hero inherit the white color */
+.hero h1,
+.hero h2,
+.hero p,
+.hero .fine {
+  color: var(--white);
+}
+
+/* Keep hero buttons above overlay */
+.hero .btn {
+  position: relative;
+  z-index: 1;
+}
+
+/* Buttons */.btn {
+  display: inline-block;
+  border-radius: 999px;
+  padding: .75rem 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff; /* text always white */
+}
+
+.btn-primary {
+  background: var(--brown-900);
+  color: #fff !important; /* forces white text */
+  border: none;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: #2f231a; /* darker on hover/focus */
+  color: #fff !important; /* keep text white */
+}
+
+
+/* Optional: for ghost buttons if you want same effect */
+.btn-ghost {
+  background: var(--brown-900); /* make background visible always */
+  color: #fff; /* text white */
+  border: none; /* optional */
+}
+
+.btn-ghost:hover {
+  background: #2f231a; /* hover darker */
+  color: #fff;
+}
+
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.card{background:var(--white);border:1px solid rgba(0,0,0,.06);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card-body{padding:1rem}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:.25rem}
+.price{font-weight:700;color:#4a3b2f}
+.link{color:var(--brown-900);font-weight:600}
+
+/* Amenities */
+.amenities{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;padding:0;margin:0}
+.amenities li{background:var(--white);border:1px solid rgba(0,0,0,.06);border-radius:14px;padding:1rem;display:flex;gap:.75rem}
+.amenity-icon{font-size:1.5rem;line-height:1}
+
+/* Audio */
+.audio-wrap {
+  background: var(--white);
+  border: 1px solid rgba(0,0,0,.06);
+  border-radius: 14px;
+  padding: 1.5rem;
+  text-align: center;
+  max-width: 600px;
+  margin-inline: auto;
+}
+.audio-wrap audio {
+  width: 100%;
+  margin-top: .5rem;
+  border-radius: 8px;
+}
+
+
+/* Offer — improve visibility over hero/video and general contrast */
+.offer{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:1.25rem;
+  align-items:center;
+
+  /* Visual treatments */
+  background: rgba(255,255,255,0.94);
+  border: 1px solid rgba(0,0,0,0.06);
+  box-shadow: 0 12px 30px rgba(20,20,20,0.18);
+  border-radius: 14px;
+  padding: 1.25rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Make list copy darker and clearer */
+.offer .bullets{
+  list-style:disc;
+  padding-left:1.25rem;
+  margin:.5rem 0;
+  color: var(--ink);
+  line-height:1.5;
+}
+
+/* Keep actions visible & buttons pop */
+.offer .actions{
+  display:flex;
+  gap:.75rem;
+  margin-top:.5rem;
+}
+.offer .btn-primary{
+  box-shadow: 0 8px 24px rgba(62,43,31,0.18);
+}
+.offer .btn-ghost{
+  /* now styled as a primary CTA inside the offer (dark background, white text) */
+  background: var(--brown-900);
+  color: var(--white);
+  border: 1px solid var(--brown-900);
+  padding: .65rem .95rem;
+  font-weight: 700;
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(62,43,31,0.18);
+  transition: background .18s ease, transform .12s ease, box-shadow .18s ease;
+}
+
+/* hover / focus states: stronger affordance */
+.offer .btn-ghost:hover,
+.offer .btn-ghost:focus{
+  background: #2f231a; /* slightly darker on hover */
+  color: var(--white);
+  box-shadow: 0 14px 36px rgba(62,43,31,0.20);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+/* visible focus ring for keyboard users */
+.offer .btn-ghost:focus-visible{
+  outline: 3px solid rgba(230,185,60,0.18);
+  outline-offset: 3px;
+}
+
+/* More prominent headings / labels inside offer */
+.offer h2,
+.offer h3 {
+  color: var(--brown-900);
+  margin-bottom: .5rem;
+}
+
+/* Optional small badge/label style for seasonal tag */
+.offer .badge{
+  display:inline-block;
+  background: linear-gradient(180deg,var(--amber-100),var(--amber-50));
+  color: var(--brown-900);
+  padding:.35rem .6rem;
+  border-radius:999px;
+  font-weight:700;
+  border: 1px solid rgba(0,0,0,0.04);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* Responsive: stack columns and keep padding on small screens */
+@media (max-width: 980px){
+  .offer{grid-template-columns:1fr; padding:1rem;}
+}
+
+/* Gallery */
+.masonry{columns:3 280px;column-gap:1rem}
+.masonry img{margin:0 0 1rem;border-radius:12px;break-inside:avoid}
+
+/* Location */
+.location-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.map-wrap{border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,.06);min-height:300px}
+.map-wrap iframe{width:100%;height:100%;min-height:300px;border:0}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:1.25rem}
+.form .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+label{display:flex;flex-direction:column;gap:.25rem}
+input,select,textarea{
+  border:1px solid #cbbba8;background:#fff;border-radius:10px;padding:.7rem .8rem;font:inherit
+}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--amber-400);border-color:var(--amber-400)}
+label.full{grid-column:1/-1}
+.contact-card{background:var(--white);border:1px solid rgba(0,0,0,.06);border-radius:14px;padding:1rem}
+
+/* Footer */
+.site-footer{background:var(--white);border-top:1px solid rgba(0,0,0,.06);padding:2rem 0;margin-top:2rem}
+.footer-inner{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;align-items:start}
+.foot-nav,.foot-social{list-style:none;padding:0;margin:0;display:grid;gap:.25rem}
+.foot-nav a,.foot-social a{color:#4a3b2f;text-decoration:none}
+.foot-nav a:hover,.foot-social a:hover{text-decoration:underline}
+
+/* Responsive */
+@media (max-width: 980px){
+  .hero-inner{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .amenities{grid-template-columns:1fr 1fr}
+  .offer{grid-template-columns:1fr}
+  .location-grid,.contact-grid{grid-template-columns:1fr}
+}
+@media (max-width: 760px){
+  .nav-toggle{display:flex}
+  .nav{position:absolute;inset:60px 0 auto 0;background:var(--sand);border-bottom:1px solid rgba(0,0,0,.06);transform:translateY(-120%);transition:.25s;opacity:0}
+  .nav.open{transform:translateY(0);opacity:1}
+  .nav ul{flex-direction:column;padding:1rem}
+  .cards{grid-template-columns:1fr}
+  .masonry{columns:1 280px}
+}
